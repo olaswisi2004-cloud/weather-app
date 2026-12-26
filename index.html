@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تطبيق الطقس</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>🌤️ تطبيق الطقس</h1>
+            <p>اعرف حالة الطقس في مدينتك</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="city-input" placeholder="اكتب اسم المدينة...">
+            <button id="search-btn">بحث</button>
+        </div>
+
+        <div id="weather-result"></div>
+
+        <div class="history">
+            <h3>عمليات البحث الأخيرة</h3>
+            <button id="clear-history">مسح السجل</button>
+            <ul id="history-list"></ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

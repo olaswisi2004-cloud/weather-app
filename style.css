@@ -1,0 +1,123 @@
+
+/* تنسيق الصفحة */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0e0e19;
+    color: white;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    max-width: 700px;
+    min-height: 85vh;
+    margin: auto;
+    background: #141421;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #29293b;
+}
+
+/* العنوان */
+header {
+    background: #1b1b30;
+    padding: 30px;
+    text-align: center;
+    border-bottom: 4px solid #ffc107;
+}
+
+header h1 {
+    color: #ffc107;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #aaa;
+}
+
+/* مربع البحث */
+.search-box {
+    display: flex;
+    gap: 10px;
+    padding: 25px;
+}
+
+input {
+    flex: 1;
+    padding: 15px;
+    border-radius: 10px;
+    border: 2px solid #33334a;
+    background: #1b1b30;
+    color: white;
+    font-size: 16px;
+}
+
+button {
+    background: #ffc107;
+    color: #111;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffda55;
+}
+
+/* نتيجة الطقس */
+#weather-result {
+    padding: 20px;
+    text-align: center;
+}
+
+/* سجل البحث */
+.history {
+    padding: 25px;
+}
+
+.history h3 {
+    color: #ffc107;
+    margin-bottom: 15px;
+}
+
+#history-list {
+    list-style: none;
+}
+
+#history-list li {
+    padding: 10px;
+    background: #1b1b30;
+    margin-bottom: 8px;
+    border-radius: 8px;
+}
+
+/* الشاشات الصغيرة */
+@media (max-width: 600px) {
+    .search-box {
+        flex-direction: column;
+    }
+}
+/* زر مسح سجل البحث */
+#clear-history {
+    background: #e74c3c;
+    color: white;
+    padding: 8px 15px;
+    font-size: 13px;
+    margin-bottom: 15px;
+    transition: 0.3s;
+}
+
+#clear-history:hover {
+    background: #c0392b;
+    transform: scale(1.05);
+}
